@@ -1,6 +1,7 @@
 # app-ads.txt - Wild Run Hyper Rush (com.hyperfungamestg.wildrunhyperrush) - Hyper FunGames TG
 OWNERDOMAIN=hyperfungamestg.github.io
 ironsrc.com, 686507, DIRECT
+google.com, pub-6824004919404938, DIRECT, f08c47fec0942fa0
 # ironSource authorized resellers (official list, docs.unity.com, updated 2026-09-21)
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
