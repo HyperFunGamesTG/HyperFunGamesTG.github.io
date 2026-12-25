@@ -3,47 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wild Run Hyper Rush · Hyper FunGames TG</title>
-<meta name="description" content="Wild Run Hyper Rush: run, grow, rescue and collect animals. A mobile game by Hyper FunGames TG.">
+<title>Wild Run Hyper Rush · Capybara launch and run game</title>
+<meta name="description" content="Yeet a capybara from a slingshot, flop across the map, then run, grow and beat silly bosses. A free game by Hyper FunGames TG.">
+<link rel="canonical" href="https://hyperfungamestg.github.io/">
+<link rel="icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wild Run Hyper Rush">
+<meta property="og:description" content="Yeet a capybara from a slingshot, flop across the map, then run, grow and beat silly bosses.">
+<meta property="og:image" content="https://hyperfungamestg.github.io/cover.jpg">
+<meta property="og:url" content="https://hyperfungamestg.github.io/">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --ink: #33144d; --muted: #6b5a7a; --card: #fffaf2; --butter: #ffc242; --peach: #ff866b; --pink: #ff94ad; --teal: #3cc7bd; }
+  :root { --ink: #12101a; --muted: #5d5b6b; --paper: #fff; --yellow: #ffd11a; --blue: #2969ff; }
   * { box-sizing: border-box; }
   body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 16px;
          font-family: "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--ink);
-         background: linear-gradient(180deg, #bfe3ff 0%, #ffe6d2 100%); }
-  .card { width: 100%; max-width: 560px; background: var(--card); border: 3px solid var(--ink); border-radius: 28px;
-          padding: 32px 24px 28px; text-align: center; box-shadow: 0 10px 0 rgba(51,20,77,.25); }
-  h1 { margin: 0; font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.05; font-weight: 900; letter-spacing: .5px; }
-  h1 .wild { color: var(--butter); } h1 .run { color: var(--peach); }
-  h1 span { -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; text-shadow: 0 5px 0 rgba(51,20,77,.35); }
-  .ribbon { display: inline-block; margin: 12px 0 18px; padding: 6px 22px; border: 3px solid var(--ink); border-radius: 999px;
-            background: var(--pink); color: #fff; font-weight: 900; font-size: 1.25rem; letter-spacing: 1px; }
-  .tag { margin: 0 0 6px; font-weight: 800; }
-  .tag.es { color: var(--muted); font-weight: 700; margin-bottom: 18px; }
-  p { margin: 0 0 14px; }
-  .buttons { display: flex; flex-direction: column; gap: 12px; margin: 22px 0 6px; }
-  .btn { display: block; padding: 14px 18px; border-radius: 18px; border: 3px solid var(--ink); text-decoration: none;
-         font-weight: 900; font-size: 1.05rem; color: #fff; box-shadow: 0 5px 0 rgba(51,20,77,.35); }
-  .play { background: var(--teal); } .privacy { background: #8a63e8; } .mail { background: var(--peach); }
-  .small { color: var(--muted); font-size: .9rem; margin-top: 18px; }
+         background: radial-gradient(circle at 50% 35%, #3f8bff 0%, #1c46d8 75%); }
+  .card { width: 100%; max-width: 620px; background: var(--paper); border: 4px solid var(--ink); border-radius: 26px;
+          overflow: hidden; text-align: center; box-shadow: 0 10px 0 var(--ink); }
+  .card img { display: block; width: 100%; height: auto; border-bottom: 4px solid var(--ink); }
+  .text { padding: 26px 24px 28px; }
+  h1 { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); }
+  .tag { display: inline-block; margin: 0 0 18px; padding: 8px 20px; background: var(--ink); color: #fff; font-weight: 900;
+         font-size: 1.15rem; transform: skewX(-8deg); }
+  p { margin: 0 0 14px; line-height: 1.45; }
+  p[lang=es] { color: var(--muted); }
+  .buttons { display: flex; flex-direction: column; gap: 14px; margin: 22px 0 6px; }
+  .btn { display: block; padding: 14px 18px; border-radius: 16px; border: 4px solid var(--ink); text-decoration: none;
+         font-weight: 900; font-size: 1.05rem; color: var(--ink); background: var(--paper); box-shadow: 0 5px 0 var(--ink); }
+  .btn:focus-visible { outline: 4px solid var(--blue); outline-offset: 3px; }
+  .play { background: var(--yellow); font-size: 1.25rem; }
+  .btn[hidden] { display: none; }
+  .small { color: var(--muted); font-size: .9rem; margin: 18px 0 0; }
 </style>
 </head>
 <body>
-<div class="card">
-  <h1><span class="wild">WILD</span> <span class="run">RUN</span></h1>
-  <div class="ribbon">HYPER RUSH</div>
-  <p class="tag">Run · Grow · Collect · Customize</p>
-  <p class="tag es" lang="es">Corre · Crece · Colecciona · Personaliza</p>
-  <p>Run through meadows, savannas, forests and crystal canyons, rescue caged animals, pick upgrades and smash an endless
-     finale. Collect 13 animals, each with a real fun fact.</p>
-  <p lang="es">Corre por praderas, sabanas, bosques y cañones de cristal, rescata animales enjaulados, elige mejoras y
-     rompe un final sin fin. Colecciona 13 animales, cada uno con un dato curioso real.</p>
-  <div class="buttons">
-    <a class="btn play" href="https://play.google.com/store/apps/details?id=com.hyperfungamestg.wildrunhyperrush">Google Play</a>
-    <a class="btn privacy" href="privacy.html">Privacy Policy · Política de privacidad</a>
-    <a class="btn mail" href="mailto:thomasgamboadev@gmail.com">Contact · Contacto</a>
+<main class="card">
+  <img src="cover.jpg" width="1200" height="630" alt="Wild Run Hyper Rush: a capybara with an orange on its head, flying">
+  <div class="text">
+    <h1>Wild Run Hyper Rush</h1>
+    <div class="tag">Animals can fly. For a bit.</div>
+    <p>Pull back the slingshot, let go and watch a capybara flop across the sky. Land on your face, keep running, grow,
+       free caged animals and beat a silly boss. 24 animals, each with a real fun fact.</p>
+    <p lang="es">Estira la resortera, suelta y mira cómo vuela un capibara. Aterriza de cara, sigue corriendo, crece,
+       rescata animales y vence a un jefe absurdo. 24 animales, cada uno con un dato curioso real.</p>
+    <div class="buttons">
+      <a class="btn play" id="web" href="play/" hidden>Play in your browser · Juega en el navegador</a>
+      <a class="btn play" href="https://play.google.com/store/apps/details?id=com.hyperfungamestg.wildrunhyperrush&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral">Google Play · Free / Gratis</a>
+      <a class="btn" href="privacy.html">Privacy Policy · Política de privacidad</a>
+      <a class="btn" href="mailto:thomasgamboadev@gmail.com">Contact · Contacto</a>
+    </div>
+    <p class="small">© 2026 Hyper FunGames TG</p>
   </div>
-  <p class="small">© 2026 Hyper FunGames TG</p>
-</div>
+</main>
+<script>
+  // The button shows up by itself once the web build is uploaded to the play/ folder.
+  fetch('play/index.html', { method: 'HEAD' }).then(r => { if (r.ok) document.getElementById('web').hidden = false; }).catch(() => {});
+</script>
 </body>
 </html>
