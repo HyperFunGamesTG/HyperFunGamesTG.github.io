@@ -1,0 +1,17 @@
+@font-face { font-family: Fredoka; src: url('FredokaOne.ttf'); font-display: swap }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1557f3; overscroll-behavior: none }
+#game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; touch-action: none; user-select: none; -webkit-user-select: none; background: #1557f3 }
+/* The very picture of the game's own loading screen (LoadingScreen, BuildLoading), so one turns into the other unseen.
+   --u is one unit of its 1080 x 1920 sheet, set by index.html. */
+#loading {
+  --u: .5px; position: fixed; inset: 0; font-family: Fredoka, 'Trebuchet MS', sans-serif; color: #fff; text-align: center; transition: opacity .2s;
+  background: radial-gradient(ellipse 60% 60% at 50% 50%, #5cbdff 0%, #57b5fe 16.7%, #49a1fc 33.3%, #3789f8 50%, #266ff5 66.7%, #1a5df2 83.3%, #1557f3 100%)
+}
+#loading.done { opacity: 0; pointer-events: none }
+#logo { position: absolute; left: 50%; top: calc(50% - 300 * var(--u)); width: calc(960 * var(--u)); transform: translate(-50%, -50%); animation: bob 1.96s ease-in-out infinite alternate }
+#percent { position: absolute; left: 0; right: 0; bottom: calc(620 * var(--u)); font-size: calc(44 * var(--u)); line-height: calc(60 * var(--u)); font-style: italic }
+#track { position: absolute; left: 50%; bottom: calc(528 * var(--u)); width: calc(780 * var(--u)); height: calc(64 * var(--u)); transform: translateX(-50%); background: #120f1a; border: calc(8 * var(--u)) solid #120f1a; border-radius: calc(32 * var(--u)); box-sizing: border-box }
+#bar { position: relative; width: 0; height: 100%; background: #ffd119; border-radius: calc(24 * var(--u)); transition: width .25s }
+#paw { position: absolute; right: calc(-59 * var(--u)); top: 50%; width: calc(118 * var(--u)); height: calc(118 * var(--u)); transform: translateY(-50%) }
+#message { position: absolute; left: 6vw; right: 6vw; bottom: calc(440 * var(--u)); font-size: max(16px, calc(52 * var(--u))) }
+@keyframes bob { from { transform: translate(-50%, calc(-50% - 7 * var(--u))) } to { transform: translate(-50%, calc(-50% + 7 * var(--u))) } }
